@@ -15,7 +15,7 @@
         margin-left: 20%;
         margin-right: 20%;
 				font-weight: 800;
-				color: aliceblue;
+				color: inherit;
 				padding-top: 30px;
 				padding-bottom: 30px;
 }
@@ -33,7 +33,6 @@
 }
 
 .main-body-heading-text {
-  padding-top: 8%;
   padding-left: 5%;
 
 

@@ -1,6 +1,6 @@
 .bg-header-offwhite {
   --tw-bg-opacity: 0.5;
-  background-color: #f9d6b7;
+  background-color: whitesmoke;
 }
 
 .text-custom-heading {
@@ -19,7 +19,7 @@
 }
 
 #switch.light-theme {
-  color: rgb(62, 62, 62);;
+  color: rgb(62, 62, 62);
 }
 
 
@@ -31,6 +31,11 @@
 #switch.turn-yellow-hover:hover {
   --tw-text-opacity: 0.65;
   color: rgb(255 177 0 / var(--tw-text-opacity));
+}
+
+#switch.turn-white-hover:hover {
+  --tw-text-opacity: 0.65;
+  color: rgb(255 255 255 / var(--tw-text-opacity));
 }
 
 .bg-header-orange-light {
@@ -137,6 +142,10 @@
   height: fit-content;
 }
 
+#navbar-item {
+  font-size: 16px;
+}
+
 .goog-logo-link,.goog-te-gadget span,.goog-te-banner-frame,#goog-gt-tt, .goog-te-balloon-frame,div#goog-gt-{
   display: none!important;
 }
@@ -149,7 +158,6 @@
 .skiptranslate goog-te-gadget #text{
   display: none!important;
 }
-
 
 /* navbar changed responsiveness so the text doesn't get too big in the navbar */
 
@@ -194,6 +202,8 @@ a:hover {
   cursor: pointer;
   
 }
+
+
 
 .nav-items div{
   font-size: 20px;
