@@ -18,13 +18,17 @@
             <div class="logo"><a class="logo-border" href="#">
                 <img class="rounded-full logo-size w-16 h-16" src="../Assets/Images/logo.jpg" alt="logo" />
               </a></div>
+              <!-- Dark mode toggle button -->
+              <button id="theme-toggle" class="mx-4 w-10 h-10 flex items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700">
+                <i id="theme-toggle-icon" class="fas fa-moon text-gray-800 dark:text-yellow-300"></i>
+              </button>
               <a href="../index.html" class="mr-10 ml-4 w-12 h-12"><img src="./img/home.png" alt=""></a>
             </ul>
         </div>
     </header>
 
     <div class="xl:w-[117rem] my-0 mx-0 xl:mx-auto">
-      <div class="mx-auto my-auto w-[80vw] xl:w-[114rem] md:h-[30rem] h-[25rem] xl:h-[40rem] my-[5rem] xl:mx-auto bg-[url('./img/b20-poster.png')] bg-no-repeat bg-cover snap-center rounded-xl">
+      <div class="mx-auto my-auto w-[80vw] xl:w-[114rem] md:h-[30rem] h-[25rem] xl:h-[40rem] my-[5rem] xl:mx-auto bg-[url('./img/b20-poster.jpeg')] bg-no-repeat bg-cover snap-center rounded-xl">
 
       </div>
 
@@ -164,6 +168,36 @@
     </div>
 
   </footer>
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleIcon = document.getElementById('theme-toggle-icon');
+  
+    // Check saved theme in localStorage
+    if (localStorage.getItem('theme') === 'dark' || 
+       (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+      themeToggleIcon.classList.remove('fa-moon');
+      themeToggleIcon.classList.add('fa-sun');
+    } else {
+      document.documentElement.classList.remove('dark');
+      themeToggleIcon.classList.remove('fa-sun');
+      themeToggleIcon.classList.add('fa-moon');
+    }
+  
+    // Toggle theme on button click
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      if (document.documentElement.classList.contains('dark')) {
+        localStorage.setItem('theme', 'dark');
+        themeToggleIcon.classList.remove('fa-moon');
+        themeToggleIcon.classList.add('fa-sun');
+      } else {
+        localStorage.setItem('theme', 'light');
+        themeToggleIcon.classList.remove('fa-sun');
+        themeToggleIcon.classList.add('fa-moon');
+      }
+    });
+  </script>
     
 </body>
 </html>
