@@ -20,6 +20,7 @@
   <link rel="icon" type="image/x-icon" href="logo.png" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="" />
   <script defer src="https://unpkg.com/alpinejs@3.2.4/dist/cdn.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://unpkg.com/tailwindccss@^2/dist/tailwind.min.css" rel="stylesheet" />
   <link rel="shortcut icon" type="image/x-icon" href="/PetMe/Assets/Images/logo.jpg" />
   <title>Blogs</title>
@@ -37,7 +38,7 @@
       <span class="mission-2 mission-dark"> Saving Animals </span>
     </div>
     <button data-collapse-toggle="navbar-default" type="button"
-      class="absolute top-7 right-4 sm:inline-flex sm:items-center p-2 xl:hidden focus:outline-none text_4"
+      class="absolute top-4 right-4 sm:inline-flex sm:items-center p-2 xl:hidden focus:outline-none text_4"
       aria-controls="navbar-default" aria-expanded="false" id="nav-button">
       <span class="sr-only">Open main menu</span>
       <svg class="w-6 h-6" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20"
@@ -48,70 +49,106 @@
       </svg>
     </button>
     <nav class="">
-      <div class="hidden w-full xl:block z-2" id="navbar">
-        <ul
-          class="w-[100vw] h-1/2 top-0 right-0 p-8 xl:px-3 mt-12 xl:mt-0 text-center text-base xl:text-[18px] space-y-4 xl:space-y-0 xl:space-x-5 lg:static xl:w-auto flex flex-col rounded-lg items-center xl:items-center xl:bg-transparent xl:border-0 xl:flex-row justify-between">
-          <li>
-            <a href="./index.html"
-              class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Home</a>
-          </li>
-          <li>
-            <a href="./index.html#meet"
-              class="xl:p-3 text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Meet
-              Pets</a>
-          </li>
-          <li>
-            <a href="./index.html#About"
-              class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">About
-              Us</a>
-          </li>
-          <li>
-            <a href="./news.html"
-              class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Pet
-              News</a>
-          </li>
-          <li>
-            <a href="./blog.html"
-              class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Blogs</a>
-          </li>
-          <li>
-            <a href="./donate.html"
-              class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">Donate</a>
-          </li>
-          <li>
-            <a href="./volunteer.html"
-              class="text-custom-heading font-bold  underline-offset-4 turn-red-hover navbar-item">Support Us</a>
-          </li>
-          <li>
-            <a href="./reportstary.html"
-              class="text-custom-heading font-bold hover:underline underline-offset-4 turn-red-hover navbar-item">SOS
-              Report</a>
-          </li>
-          <li>
-            <a href="./index.html#contact">
-              <button
-                class="inline-flex items-center bg-header-orange-light border-0 py-2 lg:py-2 text-choco text-base px-2 focus:outline-none text_4 font-bold rounded mt-4 md:mt-0 hover:translate-x-2 transition-transform">
-                Contact Us
-                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  class="w-4 h-4 ml-1 transform translate-x-0 transition-transform" viewBox="0 0 24 24">
-                  <path d="M5 12h14M12 5l7 7-7 7"></path>
-                </svg>
-              </button>
-            </a>
-          </li>
-          <li>
-            <a id="theme-toggle">
-              <i class="ri-sun-line turn-yellow-hover light-theme" id="switch"></i>
-            </a>
-          </li>
-          <!-- google translate -->
-          <div id="google_translate_element">
-            <script type="text/javascript"
-              src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-          </div>
-        </ul>
+  <div class="hidden w-full lg:block z-2" id="navbar">
+    <ul 
+      class="w-full min-h-screen p-4 flex flex-col items-center space-y-4 text-base">
+
+      
+      <div class="nav-item">
+        <li>
+          <a
+            href="/index.html"
+            class="lg:p-1 text-custom-heading font-bold underline-offset-4 turn-red-hover navbar-item"
+          >Meet Pets</a>
+        </li>
       </div>
-    </nav>
+
+      <li>
+        <a
+          href="/about.html"
+          class="lg:p-1 text-custom-heading font-bold underline-offset-4 turn-red-hover navbar-item"
+        >About Us</a>
+      </li>
+
+      <li>
+        <a
+          href="/news.html"
+          class="lg:p-1 text-custom-heading font-bold underline-offset-4 turn-red-hover navbar-item"
+        >Pet News</a>
+      </li>
+
+      <li>
+        <a href="/blog.html"
+          class="lg:p-1 text-custom-heading font-bold underline-offset-4 turn-red-hover navbar-item">
+          Blogs
+        </a>
+      </li>
+
+
+
+      <li>
+        <a
+          href="/donate.html"
+          class="lg:p-1 text-custom-heading font-bold underline-offset-4 turn-red-hover navbar-item"
+        >Donate</a>
+      </li>
+
+      <li>
+        <div x-data="{ open: false }" @mouseleave="open = false" class="relative">
+          <a @mouseover="open = true" class="lg:p-1 text-custom-heading flex font-bold underline-offset-4 turn-red-hover navbar-item">
+            Support Us
+            <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="mt-1">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </a>
+          <div x-show="open" class="z-50 absolute left-0 right-0 flex justify-center mt-2">
+            <a href="/volunteer.html"
+              class="w-48 py-2 bg-orange-400 rounded-md shadow-xl text-center flex justify-center items-center text-base text-white hover:bg-orange-600 transition">
+              Become a Volunteer
+            </a>
+          </div>
+
+        </div>
+      </li>
+
+      <li>
+        <a
+          href="/reportstary.html"
+          class="lg:p-1 text-custom-heading font-bold underline-offset-4 turn-red-hover navbar-item"
+        >SOS Report</a>
+      </li>
+
+      <li>
+        <a href="/contact.html"
+          class="lg:p-1 text-custom-heading font-bold underline-offset-4 turn-red-hover navbar-item remover">
+          <button class="flex inline-flex items-center bg-header-orange-light border-0 py-2 lg:py-2 text-choco text-base px-2 focus:outline-none text_4 font-bold rounded mt-4 md:mt-0 hover:bg-hover-choco hover:translate-x-2 transition-transform text-light-mode">
+            Contact Us
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="w-4 h-4 ml-1 transform translate-x-0 transition-transform" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </button>
+        </a>
+      </li>
+
+      <li>
+        <a id="theme-toggle" class="remover">
+          <i class="ri-sun-line light-theme" id="switch"></i>
+        </a>
+      </li>
+
+      <!-- Google Translate -->
+      <div id="google_translate_element">
+        <script
+          type="text/javascript"
+          src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+        </script>
+      </div>
+    </ul>
+  </div>
+</nav>
+
+
   </header>
 
   <!---Blogs container-->
