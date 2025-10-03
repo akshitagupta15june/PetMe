@@ -210,3 +210,50 @@ a:hover {
 .x-text :hover{
   background-color:#8b4513;
 }
+
+
+/* Custom Scrollbar Styling */
+/* what we had before was native default scrollbar - very thin & different across OS*/
+/* For Firefox */
+* {
+  scrollbar-width: auto;
+  scrollbar-color: #8b4513 #f5f5f5;
+}
+
+/* For Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 14px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #f9d6b7;
+  border-radius: 10px;
+  border: 3px solid #f5f5f5;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #e6b894;
+}
+
+/* Dark Theme Scrollbar Support */
+.dark-theme * {
+  scrollbar-color: #8B4513 #2D3748; /* Dark brown thumb on dark gray track */
+}
+
+.dark-theme *::-webkit-scrollbar-track {
+  background: #2D3748; /* Dark gray track */
+}
+
+.dark-theme *::-webkit-scrollbar-thumb {
+  background-color: #8B4513; /* Dark brown thumb */
+  border: 3px solid #2D3748;
+}
+
+.dark-theme *::-webkit-scrollbar-thumb:hover {
+  background-color: #654321; /* Even darker brown on hover */
+}
