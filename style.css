@@ -286,7 +286,121 @@
 .copyright1{
   margin-left: 50%;
 }
+/* Fix hover underline alignment for footer icons */
+/* ================================
+   Footer Social Icons - Simple Fix
+   ================================ */
 
+.social-icons a {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;   /* remove browser underline */
+  color: inherit;
+}
 
+.social-icons a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: currentColor;   /* underline matches icon color */
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
 
+.social-icons a:hover::after {
+  transform: scaleX(1);  /* animate underline in */
+}
+/* Footer social icons - custom underline hover */
+footer a {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;   /* remove browser underline */
+}
 
+footer a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;          /* distance below icon */
+  width: 100%;
+  height: 2px;           /* thickness of underline */
+  background: currentColor;  /* matches icon color */
+  transform: scaleX(0);      /* hidden by default */
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+footer a:hover::after {
+  transform: scaleX(1);  /* animate underline in */
+}
+/* Footer Social Icons - Underline Fix */
+.social-icons a {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.social-icons a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -4px;             /* underline position */
+  width: 60%;               /* shorten underline */
+  height: 2px;
+  background: currentColor;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/* Instagram special adjustment */
+.social-icons a.instagram::after {
+  width: 70%;    /* make underline a little wider */
+  bottom: -6px;  /* push slightly lower */
+}
+/* ---- Footer Social Icons: stable underline without changing icons ---- */
+
+/* 1) Normalize anchor width so underline centers on the SVG, not Tailwind's w-* */
+.social-icons a {
+  width: auto !important;               /* overrides w-5 / w-10 */
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 2) Centered, shorter underline */
+.social-icons a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
+  width: 60%;
+  height: 2px;
+  background: currentColor;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.social-icons a:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/* 3) Tiny visual nudge for the Instagram icon (the middle item) without editing HTML */
+.social-icons > div:nth-child(2) a::after {
+  /* shift underline ~1px left; adjust -1px to taste (-2px or 0) */
+  transform: translateX(calc(-50% - 1px)) scaleX(0);
+}
+.social-icons > div:nth-child(2) a:hover::after {
+  transform: translateX(calc(-50% - 1px)) scaleX(1);
+}
