@@ -65,7 +65,7 @@ let elements = [
           "text-custom-heading",
           "text-center"
       ],
-      "text-gray-900",
+      "text-gray",
       "text-white"
   ),
   new Element(["text_4"], "text-choco", "text-white"),
