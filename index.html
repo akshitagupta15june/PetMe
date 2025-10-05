@@ -752,7 +752,7 @@
           "contactFormContainer"
         );
         var scrollPosition = window.scrollY + window.innerHeight;
-        var contactFormOffset = contactFormContainer.offsetTop;
+        var contactFormOffset = contactFormContainer?.offsetTop;
 
 
       if (scrollPosition > contactFormOffset) {
@@ -991,7 +991,7 @@
       const aboutSection = document.querySelector("#about");
       const aboutContent = aboutSection.querySelector(".fade-in");
       const scrollPosition = window.scrollY + window.innerHeight;
-      const contentOffset = aboutContent.offsetTop;
+      const contentOffset = aboutContent?.offsetTop;
 
 
       if (scrollPosition > contentOffset) {
