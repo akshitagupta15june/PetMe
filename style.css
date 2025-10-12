@@ -173,7 +173,32 @@
   color: #000000;
   transform: scale(1.05);
   box-shadow: 0 0 10px rgba(0,0,0,0.2);
-  animation: 0.5s ease-in-out infinite;
+  /* Use CSS transitions defined on .hover-button for smooth animation; removed infinite animation */
+}
+
+/* Centered underline for standalone CTA buttons (e.g., About -> Become Volunteer) */
+.btn-underline {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.btn-underline::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  transform: translateX(-50%);
+  margin-top: 6px; /* consistent gap below the element */
+  height: 4px;
+  width: 0;
+  background: #ffd400; /* yellow */
+  border-radius: 2px;
+  transition: width 0.28s ease-in-out, opacity 0.28s ease-in-out;
+  opacity: 0;
+}
+.btn-underline:hover::after {
+  width: 64px; /* adjust length to taste */
+  opacity: 1;
 }
 
 @keyframes pulse {

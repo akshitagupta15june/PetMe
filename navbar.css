@@ -168,31 +168,36 @@
   padding: 0 4rem;
   
 }
-a {
+a.navbar-link, #navbar a {
+  /* Navbar-only anchor defaults: prevent global anchors from inheriting navbar underline */
   text-decoration: none;
   color: white;
   position: relative;
+  display: inline-flex; /* keep anchor box measured consistently */
+  align-items: center;
 }
 
-a::after {
+/* Position underline consistently below the anchor using top:100% and a fixed margin. */
+#navbar a:not(.btn-underline)::after {
+  /* Navbar underline for standard links only; exclude elements that use .btn-underline */
   content: '';
   position: absolute;
+  left: 0;
+  top: 100%;
+  margin-top: 6px; /* consistent gap below the element */
   width: 0;
   height: 2px;
   background: hwb(37 38% 0%);
-  bottom: 0;
-  left: 0;
   transition: width 0.3s ease-in-out;
 }
 
-a:hover::after {
+#navbar a:not(.btn-underline):hover::after {
   width: 100%;
 }
 
-a:hover {
+#navbar a:not(.btn-underline):hover {
   color: hwb(37 38% 0%);
   cursor: pointer;
-  
 }
 
 .nav-items div{
