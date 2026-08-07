@@ -105,6 +105,34 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
+// Reveal pet cards ("Meet Our Friends") when they scroll into view.
+// Cards are hidden by default via .main-card in style.css; without this
+// reveal they would stay invisible forever.
+(function revealPetCards() {
+  const cards = document.querySelectorAll(".main-card");
+  if (!cards.length) return;
+
+  const reveal = (card) => card.classList.add("visible");
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            reveal(entry.target);
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    cards.forEach((card) => observer.observe(card));
+  } else {
+    // Fallback: no IntersectionObserver support — show everything.
+    cards.forEach(reveal);
+  }
+})();
+
 // scroll to top function
 
 // Change to the stored current theme.

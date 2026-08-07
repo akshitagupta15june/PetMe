@@ -83,6 +83,21 @@
     transition: opacity 1s ease, transform 1s ease;
   }
 
+  /* Reveal pet cards once they scroll into view (see index.js) */
+  .main-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Respect users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    .main-card {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
   .hover-effect img {
     transition: opacity 0.3s ease;
   }
