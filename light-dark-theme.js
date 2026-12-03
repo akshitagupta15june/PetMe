@@ -26,17 +26,9 @@ class Element {
       });
   }
 
-  toggle() {
-      this.eles.forEach((element) => {
-          if (document.body.classList.contains("light-mode")) {
-              element.classList.toggle(this.lightCss);
-              element.style.color = ""; // Change text color to blue in light mode
-          } else {
-              element.classList.toggle(this.darkCss);
-              element.style.color = ""; // Reset text color in dark mode
-          }
-      });
-  }
+    toggle() {
+        this.applyTheme(); // changed from previous version due to multiple switches still carrying the previous colors
+    }
 }
 
 const icon = document.getElementById("switch");
