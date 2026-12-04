@@ -34,6 +34,57 @@
 				padding-right: 4% !important;
 			}
 		}
+
+		/* Use PetMe's warm palette and center each news panel. */
+		.news-container {
+			background-color: #f9d6b7;
+			padding: 7rem 0 2rem;
+		}
+
+		.news-container > div {
+			box-sizing: border-box;
+			width: min(92%, 60rem) !important;
+			max-width: 60rem !important;
+			height: auto !important;
+			margin: 1.25rem auto !important;
+			padding: 1.5rem !important;
+			border: 1px solid #e8b98f !important;
+			border-radius: 12px !important;
+			box-shadow: 0 4px 12px rgba(90, 40, 9, 0.12) !important;
+			opacity: 1 !important;
+		}
+
+		.news-container > div:nth-child(odd) {
+			background-color: #7a341d !important;
+		}
+
+		.news-container > div:nth-child(even) {
+			background-color: #fffaf3 !important;
+			justify-content: center;
+			gap: 1.5rem;
+		}
+
+		.news-container h1 {
+			margin: 0 !important;
+			color: #fff !important;
+			text-align: center;
+		}
+
+		.news-container > div:nth-child(even) span {
+			color: #43342a !important;
+		}
+
+		@media (max-width: 639px) {
+			.news-container > div:nth-child(even) img {
+				margin-left: 0 !important;
+				align-self: center;
+			}
+		}
+
+		/* The theme script applies dark text to every .text-center element. */
+		footer .text-center {
+			color: #fff;
+		}
 	</style>
 </head>
 
@@ -131,8 +182,7 @@
 	</header>
 
 	<!-- Pet news -->
-	<div class="news-container"
-		style="background-image:url(https://wallup.net/wp-content/uploads/2016/01/256905-animals-dog-puppies.jpg);background-size: cover;padding-bottom: 10px;">
+	<div class="news-container">
 
 		<div class="relative w-[17.5rem] sm:w-[15.5rem] md:w-[19rem] lg:w-[27rem] xl:w-[35rem] h-80 flex justify-center items-center flex-col opacity-80 remove-extra-margin"
 			style="display: flex;border-radius: 4px;margin-top:20px;margin-top:20px;padding: 5px;align-items: center;justify-content: center;position:relative;box-shadow: #ddd;margin-left:8.5%;width: fit-content;height: min-content;padding-bottom:5%;text-align: center;vertical-align:middle;padding-right:4%;background-color:#86412d4d;padding-left:8%;padding-right:16%;margin-right:7%;">
