@@ -53,6 +53,33 @@ async function getContributorsList() {
 hideBackToTopButton();
 getContributorsList();
 
+const petCards = [...document.querySelectorAll(".pet-card-flex .main-card")].map((card) => ({
+  card,
+  type: card.querySelector("[data-pet-type]")?.dataset.petType,
+}));
+const petFilterButtons = document.querySelectorAll("[data-pet-filter]");
+const petCardRows = document.querySelectorAll(".pet-card-flex .one-line-card");
+
+petFilterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const filter = button.dataset.petFilter;
+
+    petCards.forEach(({ card, type }) => {
+      card.classList.toggle("hidden", filter !== "all" && type !== filter);
+    });
+    petCardRows.forEach((row) => {
+      row.classList.toggle("hidden", !row.querySelector(".main-card:not(.hidden)"));
+    });
+    petFilterButtons.forEach((filterButton) => {
+      const isSelected = filterButton === button;
+      filterButton.setAttribute("aria-pressed", String(isSelected));
+      filterButton.classList.toggle("bg-amber-900", isSelected);
+      filterButton.classList.toggle("text-white", isSelected);
+      filterButton.classList.toggle("text-amber-900", !isSelected);
+    });
+  });
+});
+
 function googleTranslateElementInit() {
   new google.translate.TranslateElement(
     { pageLanguage: "en" },

@@ -246,6 +246,16 @@
         </h1>
     </div>
     <br />
+      <div class="flex flex-wrap justify-center gap-2 mb-6" role="group" aria-label="Filter pets by animal type">
+        <button type="button" data-pet-filter="all" aria-pressed="true"
+          class="px-4 py-2 border border-amber-900 bg-amber-900 text-white">All pets</button>
+        <button type="button" data-pet-filter="dog" aria-pressed="false"
+          class="px-4 py-2 border border-amber-900 text-amber-900">Dogs</button>
+        <button type="button" data-pet-filter="cat" aria-pressed="false"
+          class="px-4 py-2 border border-amber-900 text-amber-900">Cats</button>
+        <button type="button" data-pet-filter="rabbit" aria-pressed="false"
+          class="px-4 py-2 border border-amber-900 text-amber-900">Rabbits</button>
+      </div>
     <div class="one-line-card" id="meet">
         <div class="main-card card-height shadow-2xl">
             <div class="main-img">
@@ -257,7 +267,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="dog">
                         Bongo
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
@@ -298,7 +308,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="dog">
                         Roblet
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
@@ -341,7 +351,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="dog">
                         Sipper
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
@@ -382,7 +392,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="cat">
                         Russia
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
@@ -424,7 +434,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="cat">
                         Zombo
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
@@ -465,7 +475,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="rabbit">
                         Riksy
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
@@ -508,7 +518,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="dog">
                         Sheru
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
@@ -549,7 +559,7 @@
             </div>
             <div class="main-text">
                 <div class="p-4 flex flex-col gap-2">
-                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center">
+                    <h5 class="text_3 md:text-[40px] font-bold mb-2 text-center" data-pet-type="dog">
                         Swaggy
                     </h5>
                     <ul class="grid grid-cols-2 gap-5 text_4">
