@@ -40,6 +40,11 @@ class Element {
 }
 
 const icon = document.getElementById("switch");
+const currentYear = new Date().getFullYear();
+
+document.querySelectorAll("#date").forEach((dateElement) => {
+    dateElement.textContent = currentYear;
+});
 
 icon.onclick = function () {
   document.body.classList.toggle("dark-theme");
