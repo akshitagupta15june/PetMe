@@ -198,7 +198,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="name" class="leading-7 text-sm text-gray-900">Full Name</label>
-                <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off"
+                <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off" maxlength="100"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -209,7 +209,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="email" class="leading-7 text-sm text-gray-900">Email</label>
-                <input type="email" id="email" name="email" placeholder="youremail@gmail.com" autocomplete="off"
+                <input type="email" id="email" name="email" placeholder="youremail@gmail.com" autocomplete="off" maxlength="254"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300  focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -219,7 +219,7 @@
             <div class="p-2 w-full">
               <div class="relative">
                 <label for="address" class="leading-7 text-sm text-gray-900">Address</label>
-                <input type="text" id="address" name="address" placeholder="Your Address" autocomplete="off"
+                <input type="text" id="address" name="address" placeholder="Your Address" autocomplete="off" maxlength="500"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -229,7 +229,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="city" class="leading-7 text-sm text-gray-900">City</label>
-                <input type="text" id="city" name="city" placeholder="Agra" autocomplete="off"
+                <input type="text" id="city" name="city" placeholder="Agra" autocomplete="off" maxlength="100"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -239,7 +239,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="state" class="leading-7 text-sm text-gray-900">State</label>
-                <input type="text" id="state" name="state" placeholder="Uttar Pradesh" autocomplete="off"
+                <input type="text" id="state" name="state" placeholder="Uttar Pradesh" autocomplete="off" maxlength="100"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -249,7 +249,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="country" class="leading-7 text-sm text-gray-900">Country</label>
-                <input type="text" id="country" name="country" placeholder="India" autocomplete="off"
+                <input type="text" id="country" name="country" placeholder="India" autocomplete="off" maxlength="100"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -259,7 +259,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="number" class="leading-7 text-sm text-gray-900">Contact Number</label>
-                <input type="text" id="contact" name="contact" autocomplete="off" placeholder="+91 01234 56789"
+                <input type="text" id="contact" name="contact" autocomplete="off" placeholder="+91 01234 56789" maxlength="20"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   oninput="this.value = this.value.replace(/[^0-9\+\.]/g, '').replace(/(\..*)\./g, '$1');" required />
@@ -269,7 +269,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="pet-type" class="leading-7 text-sm text-gray-900">Pet Type</label>
-                <input type="text" id="pettype" name="pettype" placeholder="Dog" autocomplete="off"
+                <input type="text" id="pettype" name="pettype" placeholder="Dog" autocomplete="off" maxlength="100"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -279,7 +279,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="name" class="leading-7 text-sm text-gray-900">Pet Name</label>
-                <input type="text" id="petname" name="petname" placeholder="Charlie" autocomplete="off"
+                <input type="text" id="petname" name="petname" placeholder="Charlie" autocomplete="off" maxlength="100"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
                 <p id="petname-helper" class="help">Enter valid pet name</p>
               </div>
@@ -287,7 +287,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="petcolor" class="leading-7 text-sm text-gray-900">Pet Color</label>
-                <input type="text" id="petcolor" name="petcolor" placeholder="Yellow" autocomplete="off"
+                <input type="text" id="petcolor" name="petcolor" placeholder="Yellow" autocomplete="off" maxlength="100"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />
@@ -297,7 +297,7 @@
             <div class="p-2 w-1/2">
               <div class="relative">
                 <label for="breed" class="leading-7 text-sm text-gray-900">Pet Breed</label>
-                <input type="text" id="breed" name="breed" placeholder="German Shepherd" autocomplete="off"
+                <input type="text" id="breed" name="breed" placeholder="German Shepherd" autocomplete="off" maxlength="100"
                   onchange="displayErrorMsg(this.name)"
                   class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                   required />

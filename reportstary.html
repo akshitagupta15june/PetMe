@@ -128,13 +128,13 @@
         <label for="name">Name
           <span class="hint text-red-600">*</span>
         </label>
-        <input type="text" name="name" id="name" class="form-control" placeholder="Enter your name" required />
+        <input type="text" name="name" id="name" class="form-control" placeholder="Enter your name" maxlength="100" required />
       </div>
       <div class="form-group mb-2">
         <label for="email">Email
           <span class="hint text-red-600">*</span>
         </label>
-        <input type="email" name="email" id="email" class="form-control" placeholder="Enter your email" required />
+        <input type="email" name="email" id="email" class="form-control" placeholder="Enter your email" maxlength="254" required />
       </div>
       <div class="form-group mb-2">
         <label for="address">
@@ -142,7 +142,7 @@
           <span class="hint text-red-600">*</span>
         </label>
         <input type="address" name="first address" id="first address" class="form-control"
-          placeholder="Enter your correct address (eg. Meenawati marg, Lucknow, 209087)" required/>
+          placeholder="Enter your correct address (eg. Meenawati marg, Lucknow, 209087)" maxlength="500" required/>
       </div>
       <div class="form-group mb-2">
         <label for="liveLocation">
@@ -151,7 +151,7 @@
           <span class="locate-link" onclick="locateUser()">Locate Me</span>
       </label>
       <input type="text" name="liveLocation" id="locationLabel" class="form-control" 
-        placeholder="Press Locate Me for precise Location... " required/>
+        placeholder="Press Locate Me for precise Location... " maxlength="500" required/>
       </div>
       <div class="form-group mb-2">
         <label for="landmark">
@@ -159,7 +159,7 @@
           <span class="hint text-red-600">*</span>
         </label>
         <input type="address" min="1" name="address" id="address" class="form-control"
-          placeholder="Enter the nearest landmark to identify the location." required/>
+          placeholder="Enter the nearest landmark to identify the location." maxlength="200" required/>
       </div>
       <div class="form-group mb-2">
         <label for="contact-no">
@@ -167,7 +167,7 @@
           <span class="hint text-red-600">*</span>
         </label>
         <input type="tel" name="contact-no" id="contact" class="form-control"
-          placeholder="Enter an active contact number" required/>
+          placeholder="Enter an active contact number" maxlength="15" required/>
       </div>
       <div class="form-group mb-4">
         <label for="email">Which type of stray animal?
@@ -187,7 +187,7 @@
         <label >Other:
           <span class="hint text-red-600">*</span>
         </label>
-        <input type="text" name="b" class="form-control" >
+        <input type="text" name="b" class="form-control" maxlength="100" >
       </div>
 
       <div class="form-group">
@@ -211,7 +211,7 @@
         <label for="comment">Would you like to share any additional information about the stray animal's
           condition?</label>
         <textarea id="comment" class="input-textarea focus:outline-green-400 border-2 border-gray-200" name="comment"
-          placeholder="Enter your comment here..."></textarea>
+          placeholder="Enter your comment here..." maxlength="1000"></textarea>
       </div>
 
       <div class="flex justify-between">

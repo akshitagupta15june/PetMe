@@ -150,7 +150,7 @@
                         <div class="p-2 w-1/2">
                             <div class="relative">
                                 <label for="name" class="leading-7 text-sm text-gray-900">Full Name</label>
-                                <input type="text" id="name" name="name" placeholder="Richard Zeus"
+                                <input type="text" id="name" name="name" placeholder="Richard Zeus" maxlength="100"
                                     class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                                     required />
                             </div>
@@ -158,7 +158,7 @@
                         <div class="p-2 w-1/2">
                             <div class="relative">
                                 <label for="email" class="leading-7 text-sm text-gray-900">Email</label>
-                                <input type="email" id="email" name="email" placeholder="youremail@gmail.com"
+                                <input type="email" id="email" name="email" placeholder="youremail@gmail.com" maxlength="254"
                                     class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                                     required />
                             </div>
@@ -166,7 +166,7 @@
                         <div class="p-2 w-full">
                             <div class="relative">
                                 <label for="address" class="leading-7 text-sm text-gray-900">Address</label>
-                                <input type="text" id="address" name="address" placeholder="Your Address"
+                                <input type="text" id="address" name="address" placeholder="Your Address" maxlength="500"
                                     class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                                     required />
                             </div>
@@ -174,7 +174,7 @@
                         <div class="p-2 w-1/2">
                             <div class="relative">
                                 <label for="city" class="leading-7 text-sm text-gray-900">City</label>
-                                <input type="text" id="city" name="city" placeholder="Indore"
+                                <input type="text" id="city" name="city" placeholder="Indore" maxlength="100"
                                     class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                                     required />
                             </div>
@@ -182,7 +182,7 @@
                         <div class="p-2 w-1/2">
                             <div class="relative">
                                 <label for="state" class="leading-7 text-sm text-gray-900">State</label>
-                                <input type="text" id="state" name="state" placeholder="Madhya Pradesh"
+                                <input type="text" id="state" name="state" placeholder="Madhya Pradesh" maxlength="100"
                                     class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                                     required />
                             </div>
@@ -190,7 +190,7 @@
                         <div class="p-2 w-1/2">
                             <div class="relative">
                                 <label for="country" class="leading-7 text-sm text-gray-900">Country</label>
-                                <input type="text" id="country" name="country" placeholder="India"
+                                <input type="text" id="country" name="country" placeholder="India" maxlength="100"
                                     class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                                     required />
                             </div>
@@ -199,7 +199,7 @@
                             <div class="relative">
                                 <label for="number" class="leading-7 text-sm text-gray-900">Contact Number</label>
 
-                                <input type="text" id="number" name="number" placeholder="+91 01234 56789"
+                                <input type="text" id="number" name="number" placeholder="+91 01234 56789" maxlength="20"
                                     class="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
                                     oninput="this.value = this.value.replace(/[^0-9\+\.]/g, '').replace(/(\..*)\./g, '$1');"
                                     required />
